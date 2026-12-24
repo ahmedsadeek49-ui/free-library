@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this material, cite it as below."
+title: "eQuran Academy free library"
+abstract: "The index of eQuran Academy's free learning material: 28 curricula in 111 levels, eight browser tools and printable plans, published free at equranacademy.org."
+type: dataset
+authors:
+  - name: "eQuran Academy"
+    website: "https://equranacademy.org/"
+date-released: 2026-12-25
+url: "https://github.com/ahmedsadeek49-ui/free-library"
+repository-code: "https://github.com/ahmedsadeek49-ui/free-library"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - Quran
+  - Islamic education
+  - curriculum
+  - tajweed
+  - open educational resources
